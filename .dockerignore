@@ -1,0 +1,12 @@
+**/node_modules
+**/dist
+**/.env
+**/.env.local
+**/data
+**/*.db
+**/*.db-journal
+**/coverage
+.git
+.gitignore
+README.md
+docs
